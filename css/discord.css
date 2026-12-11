@@ -1,0 +1,21 @@
+/* Presença Discord — um único card responsivo em Flexbox. */
+.discord-card{display:flex;flex-direction:column;gap:0;width:min(100%,326px);margin:18px auto 25px;padding:13px 15px;text-align:left;background:rgba(18,10,13,.80);border:1px solid #a760685c;border-radius:13px;backdrop-filter:blur(15px);box-shadow:0 10px 35px #0005;transition:border-color .2s,background .2s;overflow:hidden}
+.discord-card:hover{border-color:#e17d89;background:rgba(24,13,17,.94)}
+.discord-head{display:flex;align-items:center;gap:12px;min-width:0}
+.discord-avatar{position:relative;flex:0 0 54px;width:54px;height:54px}
+.discord-avatar img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.discord-dot{position:absolute;bottom:-1px;right:-1px;width:17px;height:17px;border:3px solid #1c1014;border-radius:50%;background:#80848e}
+.discord-dot[data-status=online]{background:#23a559}.discord-dot[data-status=idle]{background:#f0b232}.discord-dot[data-status=dnd]{background:#f23f43}.discord-dot[data-status=offline],.discord-dot[data-status=unknown]{background:#80848e}
+.discord-dot[data-status=unknown]{background:#50464b}
+.discord-identity{display:flex;flex:1;min-width:0;flex-direction:column;line-height:1.35;gap:2px;overflow-wrap:anywhere}
+.discord-identity strong{font-size:.97rem;color:var(--fg)}
+#discord-user{font-size:.73rem;color:var(--muted)}#discord-status{font-size:.72rem;color:#d9c2c5}
+.discord-brand{width:21px;height:21px;flex:none;align-self:flex-start;color:#d9b6bf;opacity:.8}
+.discord-custom{font-size:.78rem;color:#e3d4d6;overflow-wrap:anywhere;margin-top:10px;padding-top:9px;border-top:1px solid var(--line)}
+.discord-activities{display:flex;flex-direction:column;gap:10px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.discord-activity{display:flex;align-items:center;gap:10px;min-width:0}
+.discord-activity-art{width:40px;height:40px;flex:none;border-radius:7px;object-fit:cover;background:#2c171d;color:#e4a2a7;display:flex;align-items:center;justify-content:center;font-size:18px}
+.discord-activity-copy{display:flex;flex-direction:column;gap:2px;min-width:0;line-height:1.35;overflow-wrap:anywhere}
+.discord-activity-copy strong{font-size:.8rem;font-weight:650;color:var(--fg)}
+.discord-activity-copy span{font-size:.7rem;color:var(--muted)}
+@media(max-width:560px){.discord-card{width:min(100%,305px);margin:15px auto 21px;padding:11px 13px}.discord-avatar{width:48px;height:48px;flex-basis:48px}}
